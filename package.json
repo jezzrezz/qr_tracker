@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "db:schema": "node --env-file=.env.local scripts/run-sql.mjs sql/schema.sql"
   },
   "dependencies": {
     "lucide-react": "^1.91.0",
