@@ -7,7 +7,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "db:schema": "node --env-file=.env.local scripts/run-sql.mjs sql/schema.sql"
+    "db:schema": "node --env-file=.env.local scripts/run-sql.mjs sql/schema.sql",
+    "db:seed": "node --env-file=.env.local scripts/run-sql.mjs sql/seed.sql",
+    "db:reset": "npm run db:schema && npm run db:seed"
   },
   "dependencies": {
     "lucide-react": "^1.91.0",
