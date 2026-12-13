@@ -9,7 +9,10 @@
     "lint": "eslint",
     "db:schema": "node --env-file=.env.local scripts/run-sql.mjs sql/schema.sql",
     "db:seed": "node --env-file=.env.local scripts/run-sql.mjs sql/seed.sql",
-    "db:reset": "npm run db:schema && npm run db:seed"
+    "db:reset": "npm run db:schema && npm run db:seed",
+    "nosql:seed": "node --env-file=.env.local nosql/seed.mjs",
+    "nosql:indexes": "node --env-file=.env.local nosql/indexes.mjs",
+    "nosql:explain": "node --env-file=.env.local nosql/explain.mjs"
   },
   "dependencies": {
     "lucide-react": "^1.91.0",
