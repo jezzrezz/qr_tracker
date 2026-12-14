@@ -56,11 +56,11 @@ const pick = (list) => list[Math.floor(random() * list.length)];
 
 // idea_id (from Postgres) -> owner and topic tags
 const ideas = {
-  1:  { author: 'Jesse Fisher', tags: ['equities', 'live', 'momentum'] },
-  2:  { author: 'Jesse Fisher', tags: ['futures', 'live', 'intraday'] },
-  3:  { author: 'Jesse Fisher', tags: ['futures', 'intraday', 'time-of-day'] },
-  4:  { author: 'Jesse Fisher', tags: ['equities', 'machine-learning', 'idiosyncratic'] },
-  5:  { author: 'Jesse Fisher', tags: ['equities', 'short-interest', 'long-short'] },
+  1:  { author: 'Sam Carter',   tags: ['equities', 'low-volatility', 'factor'] },
+  2:  { author: 'Sam Carter',   tags: ['futures', 'trend', 'rates'] },
+  3:  { author: 'Sam Carter',   tags: ['equities', 'pairs', 'mean-reversion'] },
+  4:  { author: 'Sam Carter',   tags: ['equities', 'analysts', 'momentum'] },
+  5:  { author: 'Sam Carter',   tags: ['equities', 'value', 'factor'] },
   6:  { author: 'Alex Rivera',  tags: ['futures', 'overnight', 'intraday'] },
   7:  { author: 'Alex Rivera',  tags: ['crypto', 'carry'] },
   8:  { author: 'Alex Rivera',  tags: ['volatility', 'carry'] },

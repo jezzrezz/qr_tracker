@@ -30,7 +30,7 @@ export async function POST(req: Request) {
   const doc = {
     idea_id: Number(b.idea_id),
     type: b.type || 'observation',
-    author: b.author || 'Jesse Fisher',
+    author: b.author || 'Sam Carter',
     tags: b.tags || [],
     text: b.text,
     created_at: new Date(),
