@@ -4,8 +4,7 @@ import { readFileSync } from 'node:fs';
 import pg from 'pg';
 
 const file = process.argv[2];
-const client = new pg.Client({ connectionString: process.env.DATABASE_URL_UNPOOLED });
-
+const client = new pg.Client({ connectionString: process.env.DATABASE_URL_UNPOOLED || process.env.DATABASE_URL });
 await client.connect();
 await client.query(readFileSync(file, 'utf8'));
 console.log(`Ran ${file}`);
